@@ -1,5 +1,7 @@
 # TRUST
 
+> **Finished.** `trust.py` expects its author's own folders. [TRUST.md](TRUST.md) is the part to read. Archived in December 2026.
+
 **Trust is not a gate. Trust is a cross-check.**
 
 A passwordless trust protocol for the natural-language internet.
